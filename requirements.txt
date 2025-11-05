@@ -1,0 +1,7 @@
+ultralytics==8.2.74
+opencv-python
+numpy
+fastapi
+uvicorn
+streamlit
+pillow
